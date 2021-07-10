@@ -1,6 +1,6 @@
 # API Routes
 
-# '/api/users'
+# '/api/user'
 * GET
 * POST
 * PUT
