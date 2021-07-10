@@ -25,6 +25,9 @@ I have not yet implement the game portion as I had 1 week to complete the curren
 * Users can create a deck to be used in-game
 * CRUD operations on decks
 
+## 5. Admin User can CRUD card database
+* Admin User can create/edit/delete cards in the database in order to change card ratios and other information
+
 ## 6. Implemented Drag and Drop Functionality
 
 ## 7. Implemented Card Flip and External API Usage
