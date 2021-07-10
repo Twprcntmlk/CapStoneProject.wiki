@@ -1,15 +1,37 @@
 # API Routes
 
 # '/api/users'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/auth'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/collections'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/decks'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/cards'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/comments'
-
+* GET
+* POST
+* PUT
+* DELETE
 # '/api/external'
+* GET
+* POST
+* PUT
+* DELETE
