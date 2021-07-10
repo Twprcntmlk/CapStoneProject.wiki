@@ -10,8 +10,8 @@ Welcome to the Gacha-Project-Wiki
 # [User Stories](https://github.com/Twprcntmlk/CapStoneProject/wiki/User-Stories)
 * Schema of the Flask PostgresQL database
 
-# [API Routes](https://github.com/Twprcntmlk/CapStoneProject/wiki/User-Stories)
+# [API Routes](https://github.com/Twprcntmlk/CapStoneProject/wiki/API-Routes)
 * API routes that will be used by the frontend routes for accessing the database from the backend
 
-# [Frontend Routes](https://github.com/Twprcntmlk/CapStoneProject/wiki/User-Stories)
+# [Frontend Routes](https://github.com/Twprcntmlk/CapStoneProject/wiki/Frontend-Routes)
 * Routes that return an HTML page that the user can interact with
