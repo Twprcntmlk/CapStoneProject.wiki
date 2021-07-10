@@ -16,7 +16,7 @@
 * Access to Card Information
 
 ## "/game" 
-* In progress page where user can play game and earn points
+* In progress page where user can play the game and earn points
 
 ## "/collection"
 * Deck builder Section where user can see cards in collection and build deck
@@ -28,4 +28,4 @@
 * Admin can update the card on current database
 
 ## "/deck" 
-* Use can see their current deck and delete if nessessary
+* Use can see their current deck and delete if necessary
