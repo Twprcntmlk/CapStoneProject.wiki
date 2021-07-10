@@ -33,3 +33,5 @@
 ## Game
 * As a logged-in user, I want to be able to use that Deck to play a game and earn points
 
+## Admin
+* As an Admin User,  I want to be able to update my card database to have CRUD on any new cards that might be added to External API
