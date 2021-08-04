@@ -14,7 +14,6 @@
 * GET
 * POST
 * PUT
-* DELETE
 # '/api/decks'
 * GET
 * POST
@@ -32,6 +31,3 @@
 * DELETE
 # '/api/external'
 * GET
-* POST
-* PUT
-* DELETE
