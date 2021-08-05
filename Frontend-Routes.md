@@ -8,24 +8,17 @@
 * Deck Builder
 * Buying Packs
 
-## "/pack-opener"
-* List of All Packs Available to User   
+## "/user" 
+* See reservations
+* See user profile
+* Change profile image
 
-## "/pack-opener/:code" 
-* Random 9 cards from Pack chosen by User   
-* Access to Card Information
+## "/listings"
+* List of All rentals available to User   
+* Image Sliders
+* Google APi
 
-## "/game" 
-* In progress page where user can play the game and earn points
-
-## "/collection"
-* Deck builder Section where user can see cards in collection and build deck
-
-## "/card/:id"
-* Card Information Page
-
-## "/admin"
-* Admin can update the card on current database
-
-## "/deck" 
-* Use can see their current deck and delete if necessary
+## "/listings/#id" 
+* Specific Listing Rental
+* Check-in Date / Check-out Date
+* CRUD Reviews
